@@ -28,16 +28,19 @@
 ## 📁 Структура проекта
 
 ```
-├── index.html          # Точка входа (HTML-шаблон)
-├── package.json        # Зависимости и скрипты
-├── tsconfig.json       # Конфигурация TypeScript
-├── vite.config.js      # Конфигурация Vite
-├── README.md           # Документация
+├── index.html              # Точка входа (HTML-шаблон)
+├── package.json            # Зависимости и скрипты
+├── tsconfig.json           # Конфигурация TypeScript
+├── vite.config.js          # Конфигурация Vite
+├── README.md               # Документация
+├── .github/
+│   └── workflows/
+│       └── deploy.yml      # Автоматический деплой на GitHub Pages
 └── src/
-    ├── main.tsx        # Точка входа React
-    ├── index.css       # Глобальные стили (Tailwind)
-    ├── App.tsx         # Главный компонент приложения
-    └── App.css         # Стили компонента App
+    ├── main.tsx            # Точка входа React
+    ├── index.css           # Глобальные стили (Tailwind)
+    ├── App.tsx             # Главный компонент приложения
+    └── App.css             # Стили компонента App
 ```
 
 ## 🚀 Как запустить
@@ -57,6 +60,21 @@ npm run typecheck
 ```
 
 Dev-сервер будет доступен по адресу: `http://localhost:3000`
+
+## 🌐 Деплой на GitHub Pages
+
+Проект настроен на автоматический деплой через **GitHub Actions**.
+
+### Настройка (один раз):
+
+1. Перейдите в **Settings → Pages** вашего репозитория
+2. В разделе **Build and deployment → Source** выберите **GitHub Actions**
+3. Готово! При каждом push в `main` сайт будет автоматически пересобираться и деплоиться
+
+### URL сайта:
+```
+https://<ваш-логин>.github.io/webcamtest/
+```
 
 ## ⚠️ Важно
 
