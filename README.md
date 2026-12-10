@@ -2,29 +2,61 @@
 
 Веб-приложение для просмотра видео с веб-камеры с возможностью делать снимки.
 
-## 🚀 Как запустить
+## 🛠 Технологии
 
-### Вариант 1: GitHub Pages (рекомендуется)
+| Технология | Описание |
+|---|---|
+| **React 18** | UI-библиотека для построения интерфейсов |
+| **TypeScript** | Типизированный JavaScript для надёжности кода |
+| **Vite** | Сборщик и dev-сервер с горячей перезагрузкой (HMR) |
+| **Tailwind CSS 4** | Utility-first CSS фреймворк |
+| **WebRTC (getUserMedia)** | Браузерный API для доступа к камере |
+| **Canvas API** | Для создания снимков с видео |
 
-1. Перейдите в **Settings → Pages** вашего репозитория
-2. Выберите **Branch: main**, **Folder: / (root)**
-3. Нажмите **Save**
-4. Откройте страницу по адресу: `https://<ваш-логин>.github.io/webcamtest/`
+### Дополнительные библиотеки
 
-### Вариант 2: Локальный сервер
+- **framer-motion** — анимации
+- **lucide-react** — иконки
+- **react-router-dom** — маршрутизация
+- **recharts** — графики и диаграммы
+- **@dnd-kit** — drag-and-drop
+- **@supabase/supabase-js** — клиент Supabase
+- **date-fns** — работа с датами
+- **canvas-confetti** — эффекты конфетти
+- **uuid** — генерация уникальных идентификаторов
 
-```bash
-# Python 3
-python -m http.server 8000
+## 📁 Структура проекта
 
-# Node.js
-npx serve
-
-# PHP
-php -S localhost:8000
+```
+├── index.html          # Точка входа (HTML-шаблон)
+├── package.json        # Зависимости и скрипты
+├── tsconfig.json       # Конфигурация TypeScript
+├── vite.config.js      # Конфигурация Vite
+├── README.md           # Документация
+└── src/
+    ├── main.tsx        # Точка входа React
+    ├── index.css       # Глобальные стили (Tailwind)
+    ├── App.tsx         # Главный компонент приложения
+    └── App.css         # Стили компонента App
 ```
 
-Затем откройте `http://localhost:8000`
+## 🚀 Как запустить
+
+```bash
+# Установка зависимостей
+npm install
+
+# Запуск dev-сервера
+npm run dev
+
+# Сборка для продакшена
+npm run build
+
+# Проверка типов
+npm run typecheck
+```
+
+Dev-сервер будет доступен по адресу: `http://localhost:3000`
 
 ## ⚠️ Важно
 
