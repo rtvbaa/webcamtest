@@ -522,8 +522,15 @@
         }
 
         // Проверка поддержки API
+        // Проверка поддержки API
         if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
             setStatus('❌ Ваш браузер не поддерживает доступ к камере.', 'error');
+            startBtn.disabled = true;
+        }
+
+        // Проверка безопасного контекста
+        if (location.protocol !== 'https:' && location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') {
+            setStatus('⚠️ Для работы камеры нужна HTTPS. Откройте через GitHub Pages или localhost.', 'error');
             startBtn.disabled = true;
         }
     </script>
